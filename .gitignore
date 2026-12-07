@@ -1,0 +1,16 @@
+# Archivos compilados de Java
+*.class
+bin/
+out/
+
+# Configuración local
+.env
+config.properties
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
