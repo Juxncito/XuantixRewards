@@ -1,0 +1,11 @@
+EVIDENCIA: GA7-220501096-AA2-EV01 – Codificación de módulos del software
+
+PROYECTO: Xuantix Rewards
+
+REPOSITORIO GITHUB:
+
+https://github.com/Juxncito/XuantixRewards.git
+
+DESCRIPCIÓN:
+
+Repositorio que contiene el desarrollo del módulo CRUD de usuarios mediante Java y JDBC, conectado a una base de datos MySQL. Incluye las funcionalidades de registro, consulta, actualización y eliminación de usuarios.
